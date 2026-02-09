@@ -1,0 +1,4 @@
+John Doe
+Experience: 5 years of Python development, building web applications with Django and Flask. Skilled in SQL and REST APIs.
+Education: BS in Computer Science.
+
