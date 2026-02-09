@@ -12,8 +12,8 @@ A standalone Python agent that analyzes resume text and recommends the top 3 job
 
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
-   cd AI-Powered-Resume-Analyzer
+   git clone https://github.com/ITtechnolo/AI-Powered-Resume-Analyzer-Job-Fit.git
+   cd AI-Powered-Resume-Analyzer-Job-Fit
    ```
 
 2. **Install dependencies**:
